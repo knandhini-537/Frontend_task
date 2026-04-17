@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - TaxSafar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-layout">
+    <div class="auth-split">
+        <!-- Left Side: Visuals -->
+        <div class="auth-visual">
+             <div class="visual-content">
+                 <a href="index.html" class="logo text-white mb-auto">
+                    <span class="logo-icon"><span class="material-icons-outlined">account_balance</span></span>
+                    TaxSafar
+                 </a>
+                 <div class="visual-text mt-auto mb-auto">
+                     <h1>Welcome Back!</h1>
+                     <p>Managing your tax filings, compliance, and accounts has never been easier. Sign in to access your customized dashboard.</p>
+                 </div>
+                 <div class="glass-testimonial mt-auto">
+                     <span class="material-icons-outlined star-icon text-yellow">star</span>
+                     <p>"TaxSafar simplified our entire financial workflow."</p>
+                     <div class="author">— Modern Business Co.</div>
+                 </div>
+             </div>
+             <div class="mesh-shape shape-a"></div>
+             <div class="mesh-shape shape-b"></div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="auth-form-wrapper">
+             <div class="auth-form-inner">
+                 <div class="form-header">
+                     <h2>Sign in to TaxSafar</h2>
+                     <p>Enter your details below to continue.</p>
+                 </div>
+                 
+                <form id="login-form" class="interactive-form auth-form-v2">
+                    <button type="button" class="btn btn-outline btn-block social-btn mb-4">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Google" width="20">
+                        Sign in with Google
+                    </button>
+                    
+                    <div class="auth-divider"><span>or sign in with email</span></div>
+
+                    <div class="input-container floating">
+                        <input type="email" id="login-email" class="input-control" placeholder=" " required>
+                        <label for="login-email">Email Address</label>
+                    </div>
+                    
+                    <div class="input-container floating mt-3">
+                        <input type="password" id="login-password" class="input-control" placeholder=" " required>
+                        <label for="login-password">Password</label>
+                        <button type="button" class="toggle-password"><span class="material-icons-outlined">visibility</span></button>
+                    </div>
+
+                    <div class="form-options mt-3">
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-link text-primary font-medium">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block loading-btn mt-4 shadow-btn">
+                        <span class="btn-text">Sign In</span>
+                        <span class="spinner material-icons-outlined">autorenew</span>
+                    </button>
+                </form>
+                
+                <p class="auth-footer text-center mt-5">Don't have an account? <a href="register.html" class="text-primary font-medium">Sign up instead</a></p>
+             </div>
+        </div>
+    </div>
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>

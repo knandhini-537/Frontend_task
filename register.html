@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - TaxSafar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-layout">
+    <div class="auth-split reverse">
+        <!-- Left Side: Visuals -->
+        <div class="auth-visual register-bg">
+             <div class="visual-content">
+                 <a href="index.html" class="logo text-white mb-auto">
+                    <span class="logo-icon"><span class="material-icons-outlined">account_balance</span></span>
+                    TaxSafar
+                 </a>
+                 <div class="visual-text mt-auto mb-auto">
+                     <h1>Join us today.</h1>
+                     <p>Get accurate return filings, automated virtual accounting, and expert consultancy entirely in the cloud.</p>
+                 </div>
+                 <div class="features-list mt-auto">
+                     <div class="feature-item"><span class="material-icons-outlined">check_circle</span> 100% Secure</div>
+                     <div class="feature-item"><span class="material-icons-outlined">check_circle</span> Certified Experts</div>
+                     <div class="feature-item"><span class="material-icons-outlined">check_circle</span> 24/7 Support</div>
+                 </div>
+             </div>
+             <div class="mesh-shape shape-a"></div>
+             <div class="mesh-shape shape-b"></div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="auth-form-wrapper">
+             <div class="auth-form-inner">
+                 <div class="form-header">
+                     <h2>Create an Account</h2>
+                     <p>Begin your compliance journey seamlessly.</p>
+                 </div>
+                 
+                <form id="register-form" class="interactive-form auth-form-v2">
+                    <div class="form-grid">
+                        <div class="input-container floating">
+                            <input type="text" id="reg-fname" class="input-control" placeholder=" " required>
+                            <label for="reg-fname">First Name</label>
+                        </div>
+                        <div class="input-container floating">
+                            <input type="text" id="reg-lname" class="input-control" placeholder=" " required>
+                            <label for="reg-lname">Last Name</label>
+                        </div>
+                    </div>
+
+                    <div class="input-container floating mt-3">
+                        <input type="email" id="reg-email" class="input-control" placeholder=" " required>
+                        <label for="reg-email">Email Address</label>
+                    </div>
+                    
+                    <div class="input-container floating mt-3">
+                        <input type="password" id="reg-password" class="input-control" placeholder=" " required>
+                        <label for="reg-password">Password</label>
+                        <button type="button" class="toggle-password"><span class="material-icons-outlined">visibility</span></button>
+                        <!-- Password Strength -->
+                        <div class="password-strength">
+                            <div class="strength-bar" id="strength-bar"></div>
+                        </div>
+                        <span class="strength-text" id="strength-text">Use 8+ characters</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block loading-btn mt-4 shadow-btn">
+                        <span class="btn-text">Create Account</span>
+                        <span class="spinner material-icons-outlined">autorenew</span>
+                    </button>
+                </form>
+                
+                <p class="auth-footer text-center mt-5">Already have an account? <a href="login.html" class="text-primary font-medium">Log In</a></p>
+             </div>
+        </div>
+    </div>
+    
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
